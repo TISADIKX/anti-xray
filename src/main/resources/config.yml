@@ -1,0 +1,35 @@
+detection:
+  steps-required: 5
+  strikes-for-ban: 3
+  reset-on-quit: true
+  max-mining-y: 62
+  vein-cluster-radius: 3.5
+  vein-max-gap-ms: 45000
+  blast-grace-ms: 20000
+  min-straight-tunnel-blocks: 6
+  max-stone-between-veins: 28
+  tracked-ores:
+    - DIAMOND_ORE
+    - DEEPSLATE_DIAMOND_ORE
+    - ANCIENT_DEBRIS
+    - EMERALD_ORE
+    - DEEPSLATE_EMERALD_ORE
+  stone-blocks:
+    - STONE
+    - DEEPSLATE
+    - TUFF
+    - GRANITE
+    - DIORITE
+    - ANDESITE
+    - NETHERRACK
+    - BASALT
+    - BLACKSTONE
+
+punishment:
+  warning-message: "&c&l[AntiXray] &fYou are using X-Ray, stop it or you will be banned."
+  countdown-seconds: 30
+  auto-ban-enabled: true
+  essentials-ban-command: "tempban {player} 1d {reason}"
+  ban-reason: "X-Ray detect successful (3/3 cycles)"
+  players-file: "xray_players.txt"
+  console-log: true
