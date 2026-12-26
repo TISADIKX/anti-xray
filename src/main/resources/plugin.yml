@@ -1,0 +1,14 @@
+name: AntiXray
+version: 1.0.0
+main: com.bloopmc.antixray.AntiXrayPlugin
+api-version: "1.21"
+commands:
+  antixray:
+    description: Manage AntiXray sessions and bans
+    usage: /antixray <status|reset|cancel> <player>
+    permission: antixray.staff
+permissions:
+  antixray.staff:
+    default: op
+  antixray.bypass:
+    default: false
